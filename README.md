@@ -20,6 +20,7 @@ My collection of awesome, easy-to-use OSINT archives for hackers and penetration
 <strong>Find where a given username appears</strong>
 - [whatsmyname.app](https://whatsmyname.app/) - all the internet
 - [https://www.namecheckr.com/](https://www.namecheckr.com/) - social media
+- [UserSearch](https://usersearch.com/) - Username research with integrated premium OSINT data; limited free username checks, with an account required for full access and payment for premium data.
 
 <strong>Fin where email addres exists<stron>
 - [holehe](https://github.com/megadose/holehe)
